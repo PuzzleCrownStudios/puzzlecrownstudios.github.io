@@ -166,4 +166,7 @@ xandr.com, 7353, RESELLER
 zetaglobal.net, 525, RESELLER
 zmaticoo.com, 5135195, RESELLER
 
+# Liftoff Monetize (formerly Vungle), which bids through AdMob mediation. From the Liftoff dashboard on 2026-12-10.
+vungle.com, 6b1ab1edd519668340501ed8, DIRECT, c107d686becd2d77
+
 ownerdomain=puzzlecrownstudios.vip
